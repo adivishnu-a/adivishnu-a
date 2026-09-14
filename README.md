@@ -26,9 +26,10 @@
 
 ### Currently Building
 
-**[NexusPay](https://github.com/adivishnu-a/nexuspay)** — A UPI-like payment system with layered architecture. Covers transaction routing, wallet management, and settlement flows. Built in Java and Spring Boot.
+**[Halflife](https://github.com/adivishnu-a/halflife)** — A spaced-repetition study tool whose review scheduler is a trained model. It predicts the half-life of each memory and schedules the next review for the moment predicted recall drops to your target.
 
-<!-- [![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=adivishnu-a&repo=nexuspay&theme=nord&hide_border=true)](https://github.com/adivishnu-a/nexuspay) -->
+
+<!-- [![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=adivishnu-a&repo=nexuspay&theme=nord&hide_border=true)](https://github.com/adivishnu-a/halflife) -->
 
 **[MF Compass](https://github.com/adivishnu-a/mf-compass)** — A mutual fund discovery platform for Indian retail investors. Ranks direct-growth plans by outperformance against their category average, not raw returns. Built on Next.js 15, Neon Postgres, and a fully automated GitHub Actions data pipeline.
 
@@ -47,7 +48,7 @@
   <img style="margin: 6px" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 
   <p><strong>Frameworks & Runtimes</strong></p>
-  <img style="margin: 6px" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <!-- <img style="margin: 6px" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" /> -->
   <img style="margin: 6px" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img style="margin: 6px" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img style="margin: 6px" src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
