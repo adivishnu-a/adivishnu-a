@@ -11,6 +11,8 @@ Previously SDE-1 at Darwinbox, Core Engineering. Lately [Halflife](https://halfl
 
 <p>
   <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px) and (pointer: coarse)" srcset="assets/stack-2row-dark.svg">
+    <source media="(max-width: 600px) and (pointer: coarse)" srcset="assets/stack-2row-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
     <img alt="Stack: TypeScript, React, Next.js, Node.js, PostgreSQL, Python, PyTorch, FastAPI" src="assets/stack-light.svg" width="100%">
   </picture>
